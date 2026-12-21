@@ -1,0 +1,109 @@
+{
+  "name": "MyWebradio",
+  "id": "ce305462-a18d-4e6a-8802-225245143ad9",
+  "version": [
+    1,
+    4,
+    4,
+    999
+  ],
+  "author": "BigGranu; MediaPortal 1.39 compatibility package by gheitmann",
+  "homepage": "https://github.com/gheitmann/MyWebradio",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Web radio plugin for MediaPortal 1.39 (x86)",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "tools/MyWebradio.dll",
+      "dest": "%Plugins%\\Windows\\MyWebradio.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{e6bff1f9-e5aa-44f7-b249-cc83d508b090}-MyWebradio.xml",
+      "dest": "%Skin%\\Titan\\MyWebradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{79457aaf-a29c-4fd5-93bd-3f4986c185c8}-MyWebradioFavoriten.xml",
+      "dest": "%Skin%\\Titan\\MyWebradioFavoriten.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{42218848-40ec-4653-a343-56b86ea23593}-MyWebradioFilter.xml",
+      "dest": "%Skin%\\Titan\\MyWebradioFilter.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{db84a5b6-eb20-4641-ac72-29f1d72539d2}-MyWebradioSetup.xml",
+      "dest": "%Skin%\\Titan\\MyWebradioSetup.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{d1f86f83-3487-4120-b6d9-d104ed1dcdc2}-MyWebradio.facade.xml",
+      "dest": "%Skin%\\Titan\\MyWebradio.facade.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{23a97d1e-b7de-4904-9bd2-fed7f750b475}-hover_MyWebradio.png",
+      "dest": "%Skin%\\Titan\\Media\\hover_MyWebradio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{bfa71a02-8b5f-4431-aa0a-61c62865c01e}-MyWebradioSender.xml",
+      "dest": "%Config%\\MyWebradioSender.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{67ac0867-d33f-44ea-a79a-959e00e064e8}-MyWebradio.xml",
+      "dest": "%Skin%\\DefaultWide\\MyWebradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{9229adcc-c758-485f-9847-a53a4797e8fb}-MyWebradioFavoriten.xml",
+      "dest": "%Skin%\\DefaultWide\\MyWebradioFavoriten.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{29d1509f-1323-46f9-97de-54355a545061}-MyWebradioFilter.xml",
+      "dest": "%Skin%\\DefaultWide\\MyWebradioFilter.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{9e257cbb-8a04-4661-9faf-a81deaaa76f6}-MyWebradioSetup.xml",
+      "dest": "%Skin%\\DefaultWide\\MyWebradioSetup.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{e6bff1f9-e5aa-44f7-b249-cc83d508b090}-MyWebradio.xml",
+      "dest": "%Skin%\\Titan\\MyWebradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{79457aaf-a29c-4fd5-93bd-3f4986c185c8}-MyWebradioFavoriten.xml",
+      "dest": "%Skin%\\Titan\\MyWebradioFavoriten.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{42218848-40ec-4653-a343-56b86ea23593}-MyWebradioFilter.xml",
+      "dest": "%Skin%\\Titan\\MyWebradioFilter.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{db84a5b6-eb20-4641-ac72-29f1d72539d2}-MyWebradioSetup.xml",
+      "dest": "%Skin%\\Titan\\MyWebradioSetup.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{d1f86f83-3487-4120-b6d9-d104ed1dcdc2}-MyWebradio.facade.xml",
+      "dest": "%Skin%\\Titan\\MyWebradio.facade.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{23a97d1e-b7de-4904-9bd2-fed7f750b475}-hover_MyWebradio.png",
+      "dest": "%Skin%\\Titan\\Media\\hover_MyWebradio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{bfa71a02-8b5f-4431-aa0a-61c62865c01e}-MyWebradioSender.xml",
+      "dest": "%Config%\\MyWebradioSender.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{67ac0867-d33f-44ea-a79a-959e00e064e8}-MyWebradio.xml",
+      "dest": "%Skin%\\DefaultWide\\MyWebradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{9229adcc-c758-485f-9847-a53a4797e8fb}-MyWebradioFavoriten.xml",
+      "dest": "%Skin%\\DefaultWide\\MyWebradioFavoriten.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{29d1509f-1323-46f9-97de-54355a545061}-MyWebradioFilter.xml",
+      "dest": "%Skin%\\DefaultWide\\MyWebradioFilter.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\mywebradio_pkg\\Installer{CopyFile}\\{9e257cbb-8a04-4661-9faf-a81deaaa76f6}-MyWebradioSetup.xml",
+      "dest": "%Skin%\\DefaultWide\\MyWebradioSetup.xml"
+    }
+  ]
+}
